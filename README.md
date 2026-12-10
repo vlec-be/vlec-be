@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I am a Full-Stack Developer based in Belgium, currently working for Mega, a belgian Energy & Telecom provider. 
+I am a Full-Stack Web Developer based in Belgium, currently working for Mega, a belgian Energy & Telecom provider. 
 
 ## Contact
 
